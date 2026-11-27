@@ -1,0 +1,2 @@
+Optional Streamlit theme configuration can be added in .streamlit/config.toml.
+No configuration is required for this app to run.
